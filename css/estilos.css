@@ -1,0 +1,68 @@
+:root {
+  --primary-color: #8a2be2;
+  --primary-dark: #6b1fb5;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  color: #333;
+}
+
+h1, h2 {
+  font-family: 'Press Start 2P', cursive;
+  color: var(--primary-color);
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+.text-purple {
+  color: var(--primary-color);
+}
+
+.header-bg {
+  background: url('../imagenes/fondo.jpg') center/cover no-repeat;
+  padding: 140px 0;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.header-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.header-bg .container {
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  border: none;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+  font-size: 0.85rem;
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+footer a:hover {
+  color: var(--primary-color);
+}
